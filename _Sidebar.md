@@ -8,3 +8,4 @@
 - [Name Protection](https://github.com/XenocodeRCE/neo-ConfuserEx/wiki/Name-Protection)
 - [Reference Proxy Protection](https://github.com/XenocodeRCE/neo-ConfuserEx/wiki/Reference-Proxy-Protection)
 - [Resources Protection](https://github.com/XenocodeRCE/neo-ConfuserEx/wiki/Resources-Protection)
+- [TypeScrambler Protection](https://github.com/XenocodeRCE/neo-ConfuserEx/wiki/TypeScrambler-Protection)
